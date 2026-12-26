@@ -29,7 +29,7 @@ POST /api/v1/betting/funding
 |-------|------|----------|-------------|
 | `product` | string | ✓ | Betting platform name (e.g., `"SportyBet"`) |
 | `account_id` | string | ✓ | Their betting account id |
-| `amount` | number | ✓ | Amount in NGN (minimum ₦100) |
+| `amount` | number | ✓ | Amount in NGN (minimum ₦100, maximum ₦50,000 per day) |
 | `customerRef` | string | | Your internal reference ID |
 | `saveAsBeneficiary` | boolean | | Save account as beneficiary |
 | `beneficiaryName` | string | | Label for saved beneficiary |
@@ -99,7 +99,7 @@ print(res.json())
 ```
 
 <Warning>
-  The minimum funding amount is **₦100**. Always verify the `account_id` with your customer before sending — funds credited to a wrong betting account cannot be reversed automatically.
+  The minimum funding amount is **₦100**. Daily betting funding is capped at **₦50,000**. Always verify the `account_id` with your customer before sending — funds credited to a wrong betting account cannot be reversed automatically.
 </Warning>
 
 <Tip>

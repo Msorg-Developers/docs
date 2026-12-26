@@ -1425,6 +1425,8 @@
                   "amount": {
                     "type": "number",
                     "minimum": 100,
+                    "maximum": 50000,
+                    "description": "Amount in NGN. Daily betting funding is capped at ₦50,000.",
                     "example": 1000
                   },
                   "customerRef": {
